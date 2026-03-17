@@ -62,3 +62,4 @@ Coming soon...
 - [Open WebUI](https://openwebui.com/) - Provides a ChatGPT-like interface for chatting with local/external language models.
 - [Synthetic Dataset Generation w/ InternVL2](https://www.kaggle.com/code/thomasanderson1962/public-synthetic-dataset-generation-w-internvl2) - A script for generating synthetic datasets from PDF files (using vision instead of text extraction).
 - [TextCraft](https://github.com/suncloudsmoon/TextCraft) - Add-in for Microsoft Word with tools for proofreading, text generation, etc.
+- [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) - Remote MCP server for searching scientific papers and returning structured experimental data (methods, results, sample sizes, quality scores) extracted from full-text studies.
