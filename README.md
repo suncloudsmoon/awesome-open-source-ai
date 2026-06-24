@@ -17,6 +17,7 @@ Awesome Open Source AI is a curated list of useful open-source AI resources, inc
 - [koboldcpp](https://github.com/LostRuins/koboldcpp) - Is the swiss army knife of LLM inference engines that supports multiple API endpoints such as Ollama.
 - [llama.cpp](https://github.com/ggerganov/llama.cpp) - Barebones LLM inference engine with additional options to control LLM output beyond those of Ollama.
 - [Ollama](https://ollama.com/) - Easy-to-use LLM inference engine offering an OpenAI-compatible API server.
+- [A3M Router](https://github.com/Das-rebel/a3m-router) - Open-source LLM routing proxy with parallel multi-LLM execution. RouterArena #1 accuracy (96.77%), $0.077/1K cost.
 - [OpenedAI Speech](https://github.com/matatonic/openedai-speech) - Great OpenAI-compatible API TTS server that works with Piper TTS, which runs fast on the CPU.
 
 # Language Models
