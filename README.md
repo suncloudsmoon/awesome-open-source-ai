@@ -59,6 +59,7 @@ Coming soon...
 
 # Tools
 
+- [Fugusashi](https://github.com/eulogik/fugusashi) - Open-source intelligent model router with CMA-ES evolved routing weights, federated learning, and human-interpretable explanations. MIT licensed.
 - [LLM Finetuning Script](https://www.kaggle.com/code/thomasanderson1962/public-llm-finetuning-script) - A script for finetuning language models based on dataset from the [synthetic dataset generation tool](https://www.kaggle.com/code/thomasanderson1962/public-synthetic-dataset-generation-w-internvl2).
 - [Open WebUI](https://openwebui.com/) - Provides a ChatGPT-like interface for chatting with local/external language models.
 - [Synthetic Dataset Generation w/ InternVL2](https://www.kaggle.com/code/thomasanderson1962/public-synthetic-dataset-generation-w-internvl2) - A script for generating synthetic datasets from PDF files (using vision instead of text extraction).
