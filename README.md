@@ -31,6 +31,7 @@ Awesome Open Source AI is a curated list of useful open-source AI resources, inc
 - [Qwen 2.5-1M](https://qwenlm.github.io/blog/qwen2.5-1m/) - Similar to Qwen 2.5 but supports a context length of up to 1M tokens, making it suitable for long-context tasks such as podcast generation.
 - [Qwen2.5 VL](https://qwenlm.github.io/blog/qwen2.5-vl/)[^4] - Great LLM that supports vision understanding (image & video) and is supported by llama.cpp.
 - [SmolLM2](https://github.com/huggingface/smollm) - A series of tiny language models that is great for tinkering around and summarizing content (not so great for finetuning).
+- [TinyDoc-VLM](https://github.com/eulogik/TinyDoc-VLM) - 256M-param document-specialist VLM for OCR, VQA, form extraction, table parsing. SigLIP + SmolLM2. Runs on CPU with ONNX. LoRA fine-tuning.
 
 [^1]: Only 1B and 38B models are open-source.
 [^2]: The 3B and 72B models are not open-source.
