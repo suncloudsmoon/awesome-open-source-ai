@@ -58,6 +58,8 @@ Coming soon...
 
 # Tools
 
+- [AudioSmith](https://github.com/hehehai/AudioSmith) - Local Apple Silicon (MLX) macOS studio for text-to-speech, voice cloning, audiobooks, dubbing, and transcription (AGPL-3.0).
+- [VoxtMini](https://github.com/hehehai/VoxtMini) - Local macOS voice input app powered by on-device speech and LLM models to transcribe, translate, and rewrite in any app (Apache-2.0).
 - [LLM Finetuning Script](https://www.kaggle.com/code/thomasanderson1962/public-llm-finetuning-script) - A script for finetuning language models based on dataset from the [synthetic dataset generation tool](https://www.kaggle.com/code/thomasanderson1962/public-synthetic-dataset-generation-w-internvl2).
 - [Open WebUI](https://openwebui.com/) - Provides a ChatGPT-like interface for chatting with local/external language models.
 - [Synthetic Dataset Generation w/ InternVL2](https://www.kaggle.com/code/thomasanderson1962/public-synthetic-dataset-generation-w-internvl2) - A script for generating synthetic datasets from PDF files (using vision instead of text extraction).
