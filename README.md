@@ -53,6 +53,9 @@ Coming soon...
 ## Speech to Text (STT)
 Coming soon...
 
+## Full-Duplex Speech-to-Speech & Omni
+- [Rush-Omni-2B](https://github.com/Shiyao-Huang/rush) - 100% Apache-2.0 full-duplex Audio+Vision+Text 2B model running offline at 175ms TTFA on Apple Silicon MLX (VoiceBench Core-3 66.24%, OBQA-455 60.88%, VAB-765 47.55%, PT_diff == 0.0; [HF Weights](https://huggingface.co/collections/swmt/rush-6b0ba4b69a8f4ab29e8cf9d5)).
+
 # Video Models
 Coming soon...
 
