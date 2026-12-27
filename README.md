@@ -58,6 +58,7 @@ Coming soon...
 
 # Tools
 
+- [Agents Upstairs](https://github.com/The-code-giant/agents-upstairs-community) - MIT-licensed local-first multi-agent workspace on Node 22 and built-in SQLite with Draft SHA-256 source receipts, revision loops, isolated CLI/local model pools, and zero idle AI tokens. ([Website](https://www.agentsupstairs.com) · [Product Hunt](https://www.producthunt.com/products/agents-upstairs))
 - [LLM Finetuning Script](https://www.kaggle.com/code/thomasanderson1962/public-llm-finetuning-script) - A script for finetuning language models based on dataset from the [synthetic dataset generation tool](https://www.kaggle.com/code/thomasanderson1962/public-synthetic-dataset-generation-w-internvl2).
 - [Open WebUI](https://openwebui.com/) - Provides a ChatGPT-like interface for chatting with local/external language models.
 - [Synthetic Dataset Generation w/ InternVL2](https://www.kaggle.com/code/thomasanderson1962/public-synthetic-dataset-generation-w-internvl2) - A script for generating synthetic datasets from PDF files (using vision instead of text extraction).
